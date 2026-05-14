@@ -1,0 +1,39 @@
+{
+    "languages": [
+        {
+            "code": "en",
+            "name": "English",
+            "voice": "Ryan",
+            "onnx_url": "https://raw.githubusercontent.com/Mekky/Cardy-Assets/main/models/en_US/ryan/en_US-ryan-medium.onnx",
+            "json_url": "https://raw.githubusercontent.com/Mekky/Cardy-Assets/main/models/en_US/ryan/en_US-ryan-medium.onnx.json"
+        },
+        {
+            "code": "ar",
+            "name": "Arabic",
+            "voice": "Kareem",
+            "onnx_url": "https://raw.githubusercontent.com/Mekky/Cardy-Assets/main/models/ar_SA/kareem/ar_SA-kareem-medium.onnx",
+            "json_url": "https://raw.githubusercontent.com/Mekky/Cardy-Assets/main/models/ar_SA/kareem/ar_SA-kareem-medium.onnx.json"
+        },
+        {
+            "code": "fr",
+            "name": "French",
+            "voice": "Siwis",
+            "onnx_url": "https://raw.githubusercontent.com/Mekky/Cardy-Assets/main/models/fr_FR/siwis/fr_FR-siwis-medium.onnx",
+            "json_url": "https://raw.githubusercontent.com/Mekky/Cardy-Assets/main/models/fr_FR/siwis/fr_FR-siwis-medium.onnx.json"
+        },
+        {
+            "code": "es",
+            "name": "Spanish",
+            "voice": "Sharvard",
+            "onnx_url": "https://raw.githubusercontent.com/Mekky/Cardy-Assets/main/models/es_ES/sharvard/es_ES-sharvard-medium.onnx",
+            "json_url": "https://raw.githubusercontent.com/Mekky/Cardy-Assets/main/models/es_ES/sharvard/es_ES-sharvard-medium.onnx.json"
+        },
+        {
+            "code": "de",
+            "name": "German",
+            "voice": "Thorsten",
+            "onnx_url": "https://raw.githubusercontent.com/Mekky/Cardy-Assets/main/models/de_DE/thorsten/de_DE-thorsten-medium.onnx",
+            "json_url": "https://raw.githubusercontent.com/Mekky/Cardy-Assets/main/models/de_DE/thorsten/de_DE-thorsten-medium.onnx.json"
+        }
+    ]
+}
