@@ -1,0 +1,24 @@
+name: Move Models to Release
+
+on:
+  workflow_dispatch: # ده بيسمحلك تشغل السكريبت بضغطة زرار من المتصفح
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+        with:
+          lfs: true # السطر ده مهم جداً عشان يسحب الملفات الأصلية مش اختصاراتها
+
+      - name: Create Release and Upload Assets
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.0 # رقم الإصدار
+          name: "Cardy TTS Models v1.0.0" # اسم الإصدار
+          files: |
+            **/*.onnx
+            **/*.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
